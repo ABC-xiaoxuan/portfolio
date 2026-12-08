@@ -62,13 +62,13 @@ check('baseline cache measurements match the source', () => {
 })
 check('experiment scope and cost baseline are explicit', () => {
   const note = doc.querySelector('.numbers-note')?.textContent || ''
-  return note.includes('各配置仅 1 个运行样本') && note.includes('$1.80 → $1.42') && note.includes('并非相对最初版本降本')
+  return note.includes('单次运行样本') && note.includes('320k / 16 → 480k / 24') && note.includes('并非相对最初版本降本')
 })
-check('engineering work is described without obsolete measurements', () => text.includes('prompt_cache_key') && text.includes('15–25k') && !/50–60%|74 次|20%/.test(text))
+check('engineering work is desensitized and omits obsolete measurements', () => text.includes('会话级缓存键') && text.includes('15–25k') && !/50–60%|74 次|20%|Epeius|\bCAD\b|水贝钻石|安费诺|滁州学院|context_budget|prompt_cache_key|\$1\.80|\$1\.42|2026-10-16|7,040|戴玮轩/.test(text))
 check('all three experience rows rendered', () => doc.querySelectorAll('.timeline > li').length === 3)
-check('education omits GPA and retains degree', () => {
+check('education omits school and GPA while retaining degree', () => {
   const education = doc.querySelector('.edu')?.textContent || ''
-  return education.includes('滁州学院') && education.includes('软件工程 · 本科') && !/GPA|绩点|3\.36/i.test(text)
+  return !education.includes('滁州学院') && education.includes('软件工程 · 本科') && !/GPA|绩点|3\.36/i.test(text)
 })
 check('all four skill groups rendered', () => doc.querySelectorAll('.skills .sk').length === 4)
 check('external links are present', () => doc.querySelectorAll('a[href^="http"]').length >= 3)

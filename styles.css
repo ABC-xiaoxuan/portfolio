@@ -278,7 +278,7 @@ mark { background: var(--accent-soft); color: var(--ink); font-weight: 600; padd
   .reveal, .t, .c { opacity: 1; transform: none; }
 }
 
-/* ---------- 3D CAD / context scene ---------- */
+/* ---------- 3D NURBS / context scene ---------- */
 .cad-visual {
   position: relative;
   min-height: clamp(250px, 25vw, 360px);

@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "冬望星 · AI 全栈工程师个人简历网站（Token / CAD / Context）",
+  "description": "冬望星 · AI 全栈工程师个人网站",
   "scripts": {
     "build": "node build.mjs",
     "audit": "node audit-static.mjs",

@@ -17,17 +17,17 @@ const STATS = {
 
 const projects = [
   {
-    date: '2026.08 – 至今', label: '全栈 · 三端', title: '水贝钻石', subtitle: '珠宝 3D 素材管理与展示平台',
+    date: '2026.08 – 至今', label: '全栈 · 三端', title: '3D 素材管理与展示平台', subtitle: 'Web 后台 + 移动端三端协同',
     points: [['后端', 'Spring Boot 分层 REST API，用户 / 素材 / 收藏 / 轮播 / 两级标签数据模型。'], ['管理后台', '基于 Soybean Admin（Vue 3）二次开发，角色权限与统一错误处理。'], ['移动端', 'Flutter 按 Service / Repository / ViewModel 分层。'], ['3D', 'OBJ / STL 存 RustFS，Three.js 按包围盒居中、沿最薄轴设初始视角。']],
     stack: 'Spring Boot · JPA · Vue 3 · Pinia · Flutter · Three.js · RustFS',
   },
   {
-    date: '2026.02 – 2026.10', label: '已上线', title: 'getnurbs.com', subtitle: 'image-to-CAD 在线平台 · 独立开发', link: true,
-    points: [['后端', '图像解析、NURBS 曲面生成与 CAD 文件导出接口。'], ['前端', '上传、预览、参数配置与结果下载，优化大图渲染。'], ['开源', <>沉淀出 Agent Skill <a href="https://github.com/ABC-xiaoxuan/award-level-web-design" target="_blank" rel="noopener">award-level-web-design ↗</a>，支持 Claude Code / Codex / Cursor 等 30+ 工具。</>]],
+    date: '2026.02 – 2026.10', label: '已上线', title: 'getnurbs.com', subtitle: '图像转 NURBS 曲面在线平台 · 独立开发', link: true,
+    points: [['后端', '图像解析、NURBS 曲面生成与工业模型文件导出接口。'], ['前端', '上传、预览、参数配置与结果下载，优化大图渲染。'], ['开源', <>沉淀出 Agent Skill <a href="https://github.com/ABC-xiaoxuan/award-level-web-design" target="_blank" rel="noopener">award-level-web-design ↗</a>，支持 Claude Code / Codex / Cursor 等 30+ 工具。</>]],
     stack: 'Python · Flask · React · TypeScript', live: true,
   },
   {
-    date: '2025.03 – 2025.08', label: '项目负责人', title: '安费诺信息化项目', subtitle: '产线设备数据采集',
+    date: '2025.03 – 2025.08', label: '项目负责人', title: '产线设备数据采集系统', subtitle: '工业产线信息化改造',
     points: [['采集', 'Modbus RTU（RS-232）读取设备数据，解析入库 PostgreSQL。'], ['重构', '原采集链路频繁故障，重构后连续稳定运行一年无故障。']],
     stack: 'Python · 繁易 SCADA · Modbus RTU · PostgreSQL',
   },
@@ -124,7 +124,7 @@ function Hero() {
       </div>
       <div className="intro">
         <p className="who"><strong>冬望星</strong><span>AI 全栈工程师</span></p>
-        <p className="lede">两年全栈经验。负责企业级 CAD AI Agent 的上下文与缓存优化，主 Agent 缓存率 55.51% → 73.0%。用 Claude Code / Codex 独立交付过 Web、App 和后台三端。</p>
+        <p className="lede">两年全栈经验。负责企业级 AI Agent 的上下文与缓存优化，主 Agent 缓存率 55.51% → 73.0%。用 Claude Code / Codex 独立交付过 Web、App 和后台三端。</p>
         <div className="actions">
           <a className="btn btn-primary" href="mailto:dongwangxing@foxmail.com">写邮件给我</a>
           <a className="btn" href="https://github.com/ABC-xiaoxuan" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
@@ -163,7 +163,7 @@ function Numbers() {
     <Reveal className="num"><p className="n"><span className="from">4</span><span className="arr" aria-hidden="true">→</span><CountUp to={2} /></p><p className="cap">同输入四轮评估 · 重建次数</p></Reveal>
     <Reveal className="num"><p className="n">≈ <CountUp to={21} />%</p><p className="cap">同代码不同上限 · 单轮费用下降</p></Reveal>
     <Reveal className="num"><p className="n"><CountUp to={480} /><small>k / 24</small></p><p className="cap">上下文上限 · 字符 / 图片张数</p></Reveal>
-    <p className="numbers-note">2026-10-16 实验：同一输入，每次运行 4 轮评估，各配置仅 1 个运行样本，稳定性待复测。费用对照为同代码的 320k / 16 → 480k / 24（$1.80 → $1.42 / 轮），并非相对最初版本降本。</p>
+    <p className="numbers-note">对照说明：同一输入、每次运行 4 轮评估，各配置为单次运行样本，稳定性待复测。费用降幅为同代码不同上下文上限（320k / 16 → 480k / 24）对照结果，并非相对最初版本降本。</p>
   </section>
 }
 
@@ -241,16 +241,16 @@ function Work() {
     <SecHead idx="01" name="work" title="项目" note="按时间倒序。每一项都写清了哪部分是我做的。" />
     <Reveal as="article" className="feature"><div className="feature-text">
       <p className="tag-row"><span className="tag tag-accent">重点</span><span className="tag">2026.07 – 至今</span><span className="tag">团队协作</span></p>
-      <h3>Epeius<span>企业级 CAD AI Agent</span></h3>
-      <p className="sum">团队自研的 CAD 专用 Agent，编排框架覆盖 Agent Runtime、Tool Calling、Context 与 Memory。我负责其中的<mark>上下文与模型缓存优化模块</mark>。</p>
+      <h3>企业级 AI Agent<span>上下文与模型缓存优化</span></h3>
+      <p className="sum">团队自研的多工具协作 AI Agent，编排框架覆盖 Agent Runtime、Tool Calling、Context 与 Memory。我负责其中的<mark>上下文与模型缓存优化模块</mark>。</p>
       <Points points={[
-        ['失效定位', '通过请求指纹与重建 trace，定位本地 context_budget 重建导致前缀回退至 7,040 token，排除工具 schema 变化；Agent / Reviewer 分开统计。'],
-        ['前缀稳定', 'session 固定 prompt_cache_key，resume 后复用缓存；切换单工具调用模式不再修改 system prompt。'],
-        ['结果精简', '统一评估结果的追加 / 重建表示，单份约 30k → 7k 字符；精简 prepare 回执与重复快照，每轮减少约 15–25k 字符，保留当前决策依据与加密 reasoning。'],
+        ['失效定位', '通过请求指纹与重建链路追踪，定位本地上下文预算触发重建导致前缀大幅回退，排除工具定义变化干扰；按执行角色分开统计命中率。'],
+        ['前缀稳定', '固定会话级缓存键，支持断点续跑复用历史缓存；切换单工具调用模式时保持系统提示词不变。'],
+        ['结果精简', '统一评估结果的追加 / 重建表示，单份约 30k → 7k 字符；精简工具回执与重复快照，每轮减少约 15–25k 字符，保留当前决策依据与推理状态。'],
         ['预算调优', '调整重建填充比例，上限由 320k 字符 / 16 张图调至 480k / 24；同输入四轮样本中缓存率 55.51% → 73.0%，重建 4 → 2 次。'],
-        ['费用对照', '同代码不同上限对照中，重建 5 → 2 次，单轮 $1.80 → $1.42（约降 21%）；工具调用次数仍会影响费用。'],
+        ['费用对照', '同代码不同上限对照中，重建 5 → 2 次，单轮费用约降 21%；实际费用仍受工具调用次数影响。'],
       ]} />
-      <p className="stack">Python · asyncio · HTTPX · OpenAI SDK · LiteLLM · PyVista / VTK · trimesh</p>
+      <p className="stack">Python · asyncio · HTTPX · OpenAI SDK · LiteLLM</p>
     </div><CacheDemo /></Reveal>
     <div className="cards">{projects.map((project) => <Reveal as="article" className="card" key={project.title}><ProjectCard project={project} /></Reveal>)}</div>
   </section>
@@ -258,11 +258,11 @@ function Work() {
 
 function Experience() {
   const jobs = [
-    ['2026.02 – 至今', '深圳市昊羽兴信息科技有限公司', '全栈开发工程师', '与技术主管协作研发企业级 CAD AI Agent（Epeius），负责上下文与缓存优化及可观测性（会话级缓存键、工具结果精简、预算调优）。深度使用 Claude Code / Codex 完成前后端链路开发，独立负责多个 Web / App 项目上线。'],
+    ['2026.02 – 至今', '深圳市昊羽兴信息科技有限公司', '全栈开发工程师', '与技术主管协作研发企业级 AI Agent，负责上下文与缓存优化及可观测性（会话级缓存键、工具结果精简、预算调优）。深度使用 Claude Code / Codex 完成前后端链路开发，独立负责多个 Web / App 项目上线。'],
     ['2024.10 – 2026.01', '江苏久众新视智能科技有限公司', '信息化工程师', 'Python 编写采集脚本，通过 OPC UA / MQTT / Modbus 对接产线设备。设计数据缓冲与重传机制，对接 InfluxDB / PostgreSQL 与 MES / ERP，构建设备监控与生产分析平台。'],
     ['2024.06 – 2024.09', '江苏慕沁智能科技有限公司', '实施运维工程师', '独立交付金融及 IoT 项目实施，负责 Linux 环境部署、服务器配置与运维（Docker / Nginx / Nacos）。'],
   ]
-  return <section id="experience" className="section wrap"><SecHead idx="02" name="experience" title="经历" note="先在产线上让数据稳定流动，再让大模型的上下文被复用。" /><ol className="timeline">{jobs.map(([when, company, role, desc]) => <Reveal as="li" key={company}><p className="t-when">{when}</p><div><h3>{company}</h3><p className="t-role">{role}</p><p className="t-desc">{desc}</p></div></Reveal>)}</ol><Reveal as="p" className="edu"><span className="t-when">2020.09 – 2024.07</span><span><b>滁州学院</b> · 软件工程 · 本科</span></Reveal></section>
+  return <section id="experience" className="section wrap"><SecHead idx="02" name="experience" title="经历" note="先在产线上让数据稳定流动，再让大模型的上下文被复用。" /><ol className="timeline">{jobs.map(([when, company, role, desc]) => <Reveal as="li" key={company}><p className="t-when">{when}</p><div><h3>{company}</h3><p className="t-role">{role}</p><p className="t-desc">{desc}</p></div></Reveal>)}</ol><Reveal as="p" className="edu"><span className="t-when">2020.09 – 2024.07</span><span><b>软件工程</b> · 本科</span></Reveal></section>
 }
 
 function Skills() {
