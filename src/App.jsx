@@ -123,7 +123,7 @@ function Hero() {
         <span className="meter-bar"><i style={{ transform: `scaleX(${shown / total})` }} /></span>
       </div>
       <div className="intro">
-        <p className="who"><strong>戴玮轩</strong><span>AI 全栈工程师</span></p>
+        <p className="who"><strong>冬望星</strong><span>AI 全栈工程师</span></p>
         <p className="lede">两年全栈经验。负责企业级 CAD AI Agent 的上下文与缓存优化，主 Agent 缓存率 55.51% → 73.0%。用 Claude Code / Codex 独立交付过 Web、App 和后台三端。</p>
         <div className="actions">
           <a className="btn btn-primary" href="mailto:dongwangxing@foxmail.com">写邮件给我</a>
@@ -316,8 +316,8 @@ export default function App() {
   }, [])
   return <>
     <AmbientBackground dim={!pastHero} />
-    <header className={`topbar${scrolled ? ' scrolled' : ''}`}><div className="topbar-in wrap"><a className="mark" href="#top" aria-label="回到顶部"><span className="mark-tok">戴</span><span className="mark-tok">玮轩</span></a><nav aria-label="主导航"><a href="#work">项目</a><a href="#experience">经历</a><a href="#skills">技能</a><ThemeToggle /><a className="nav-cta" href="#contact">联系我</a></nav></div><span className="read-bar" ref={barRef} aria-hidden="true" /></header>
+    <header className={`topbar${scrolled ? ' scrolled' : ''}`}><div className="topbar-in wrap"><a className="mark" href="#top" aria-label="回到顶部"><span className="mark-tok">冬</span><span className="mark-tok">望星</span></a><nav aria-label="主导航"><a href="#work">项目</a><a href="#experience">经历</a><a href="#skills">技能</a><ThemeToggle /><a className="nav-cta" href="#contact">联系我</a></nav></div><span className="read-bar" ref={barRef} aria-hidden="true" /></header>
     <main id="top"><Hero /><Numbers /><Work /><Experience /><Skills /><Contact /></main>
-    <footer className="foot wrap"><span>© 2026 戴玮轩</span><span className="foot-tok">本页 <b>{pageTokens}</b> tokens</span></footer>
+    <footer className="foot wrap"><span>© 2026 冬望星</span><span className="foot-tok">本页 <b>{pageTokens}</b> tokens</span></footer>
   </>
 }
